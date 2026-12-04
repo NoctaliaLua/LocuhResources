@@ -1,0 +1,13 @@
+All animations:
+Idle
+IdleCrouch
+Kill
+Sit
+Spawn
+Sprint
+Walk
+WalkCrouch
+jumpscare
+
+Extra keys:
+no key left = jumpscare (plays once)
